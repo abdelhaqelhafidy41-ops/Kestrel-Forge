@@ -11,13 +11,13 @@
           "name": "godot-3.6.3-stable.tar.xz",
           "sizeBytes": 26479192,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/3.6.3-stable/godot-3.6.3-stable.tar.xz",
-          "downloadCount": 395
+          "downloadCount": 397
         },
         {
           "name": "Godot_v3.6.3-stable_android_editor.apk",
           "sizeBytes": 110128170,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/3.6.3-stable/Godot_v3.6.3-stable_android_editor.apk",
-          "downloadCount": 11710
+          "downloadCount": 11830
         },
         {
           "name": "Godot_v3.6.3-stable_linux.arm32.zip",
@@ -35,7 +35,7 @@
           "name": "Godot_v3.6.3-stable_linux_headless.64.zip",
           "sizeBytes": 32276678,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/3.6.3-stable/Godot_v3.6.3-stable_linux_headless.64.zip",
-          "downloadCount": 1995
+          "downloadCount": 2018
         },
         {
           "name": "Godot_v3.6.3-stable_linux_server.64.zip",
@@ -59,7 +59,7 @@
           "name": "Godot_v3.6.3-stable_mono_osx.universal.zip",
           "sizeBytes": 90578118,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/3.6.3-stable/Godot_v3.6.3-stable_mono_osx.universal.zip",
-          "downloadCount": 11379
+          "downloadCount": 11423
         },
         {
           "name": "Godot_v3.6.3-stable_mono_win32.zip",
@@ -71,7 +71,7 @@
           "name": "Godot_v3.6.3-stable_mono_win64.zip",
           "sizeBytes": 64368288,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/3.6.3-stable/Godot_v3.6.3-stable_mono_win64.zip",
-          "downloadCount": 515
+          "downloadCount": 516
         },
         {
           "name": "Godot_v3.6.3-stable_mono_x11_32.zip",
@@ -89,7 +89,7 @@
           "name": "Godot_v3.6.3-stable_osx.universal.zip",
           "sizeBytes": 58345351,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/3.6.3-stable/Godot_v3.6.3-stable_osx.universal.zip",
-          "downloadCount": 775
+          "downloadCount": 777
         },
         {
           "name": "Godot_v3.6.3-stable_web_editor.zip",
@@ -101,13 +101,13 @@
           "name": "Godot_v3.6.3-stable_win32.exe.zip",
           "sizeBytes": 29793998,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/3.6.3-stable/Godot_v3.6.3-stable_win32.exe.zip",
-          "downloadCount": 427
+          "downloadCount": 428
         },
         {
           "name": "Godot_v3.6.3-stable_win64.exe.zip",
           "sizeBytes": 35756983,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/3.6.3-stable/Godot_v3.6.3-stable_win64.exe.zip",
-          "downloadCount": 1985
+          "downloadCount": 1995
         },
         {
           "name": "Godot_v3.6.3-stable_x11.32.zip",
@@ -119,7 +119,7 @@
           "name": "Godot_v3.6.3-stable_x11.64.zip",
           "sizeBytes": 34867665,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/3.6.3-stable/Godot_v3.6.3-stable_x11.64.zip",
-          "downloadCount": 21435
+          "downloadCount": 21456
         }
       ],
       "status": "ok"

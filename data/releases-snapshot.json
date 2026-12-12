@@ -11,157 +11,157 @@
           "name": "godot-4.8-stable.tar.xz",
           "sizeBytes": 56962816,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/godot-4.8-stable.tar.xz",
-          "downloadCount": 142
+          "downloadCount": 364
         },
         {
           "name": "Godot_v4.8-stable_android_debug.perfetto.apk",
           "sizeBytes": 124073360,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_android_debug.perfetto.apk",
-          "downloadCount": 40
+          "downloadCount": 88
         },
         {
           "name": "Godot_v4.8-stable_android_editor.apk",
           "sizeBytes": 627086184,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_android_editor.apk",
-          "downloadCount": 434
+          "downloadCount": 946
         },
         {
           "name": "Godot_v4.8-stable_android_editor_horizonos.apk",
           "sizeBytes": 146228037,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_android_editor_horizonos.apk",
-          "downloadCount": 188
+          "downloadCount": 388
         },
         {
           "name": "Godot_v4.8-stable_android_editor_picoos.apk",
           "sizeBytes": 153656790,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_android_editor_picoos.apk",
-          "downloadCount": 185
+          "downloadCount": 378
         },
         {
           "name": "Godot_v4.8-stable_android_release.perfetto.apk",
           "sizeBytes": 105418905,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_android_release.perfetto.apk",
-          "downloadCount": 145
+          "downloadCount": 306
         },
         {
           "name": "Godot_v4.8-stable_android_source.perfetto.zip",
           "sizeBytes": 213044127,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_android_source.perfetto.zip",
-          "downloadCount": 20
+          "downloadCount": 27
         },
         {
           "name": "Godot_v4.8-stable_linux.arm32.zip",
           "sizeBytes": 59895412,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.arm32.zip",
-          "downloadCount": 45
+          "downloadCount": 58
         },
         {
           "name": "Godot_v4.8-stable_linux.arm64.zip",
           "sizeBytes": 63653579,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.arm64.zip",
-          "downloadCount": 219
+          "downloadCount": 456
         },
         {
           "name": "Godot_v4.8-stable_linux.x86_32.zip",
           "sizeBytes": 63241332,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_32.zip",
-          "downloadCount": 43
+          "downloadCount": 53
         },
         {
           "name": "Godot_v4.8-stable_linux.x86_64.zip",
           "sizeBytes": 66987858,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip",
-          "downloadCount": 3941
+          "downloadCount": 9907
         },
         {
           "name": "Godot_v4.8-stable_macos.arm64.zip",
           "sizeBytes": 66346009,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_macos.arm64.zip",
-          "downloadCount": 456
+          "downloadCount": 2466
         },
         {
           "name": "Godot_v4.8-stable_macos.x86_64.zip",
           "sizeBytes": 73182159,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_macos.x86_64.zip",
-          "downloadCount": 65
+          "downloadCount": 172
         },
         {
           "name": "Godot_v4.8-stable_mono_linux_arm32.zip",
           "sizeBytes": 90478655,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_linux_arm32.zip",
-          "downloadCount": 35
+          "downloadCount": 44
         },
         {
           "name": "Godot_v4.8-stable_mono_linux_arm64.zip",
           "sizeBytes": 94224073,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_linux_arm64.zip",
-          "downloadCount": 47
+          "downloadCount": 60
         },
         {
           "name": "Godot_v4.8-stable_mono_linux_x86_32.zip",
           "sizeBytes": 93817013,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_linux_x86_32.zip",
-          "downloadCount": 45
+          "downloadCount": 58
         },
         {
           "name": "Godot_v4.8-stable_mono_linux_x86_64.zip",
           "sizeBytes": 97603374,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_linux_x86_64.zip",
-          "downloadCount": 237
+          "downloadCount": 658
         },
         {
           "name": "Godot_v4.8-stable_mono_macos.arm64.zip",
           "sizeBytes": 96933994,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_macos.arm64.zip",
-          "downloadCount": 46
+          "downloadCount": 103
         },
         {
           "name": "Godot_v4.8-stable_mono_macos.x86_64.zip",
           "sizeBytes": 103811649,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_macos.x86_64.zip",
-          "downloadCount": 22
+          "downloadCount": 37
         },
         {
           "name": "Godot_v4.8-stable_mono_win32.zip",
           "sizeBytes": 103869795,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_win32.zip",
-          "downloadCount": 77
+          "downloadCount": 118
         },
         {
           "name": "Godot_v4.8-stable_mono_win64.zip",
           "sizeBytes": 101294273,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_win64.zip",
-          "downloadCount": 467
+          "downloadCount": 959
         },
         {
           "name": "Godot_v4.8-stable_mono_windows_arm64.zip",
           "sizeBytes": 101748950,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_windows_arm64.zip",
-          "downloadCount": 60
+          "downloadCount": 92
         },
         {
           "name": "Godot_v4.8-stable_web_editor.zip",
           "sizeBytes": 38366449,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_web_editor.zip",
-          "downloadCount": 46
+          "downloadCount": 70
         },
         {
           "name": "Godot_v4.8-stable_win32.exe.zip",
           "sizeBytes": 72551845,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_win32.exe.zip",
-          "downloadCount": 103
+          "downloadCount": 162
         },
         {
           "name": "Godot_v4.8-stable_win64.exe.zip",
           "sizeBytes": 70001334,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_win64.exe.zip",
-          "downloadCount": 4011
+          "downloadCount": 9436
         },
         {
           "name": "Godot_v4.8-stable_windows_arm64.exe.zip",
           "sizeBytes": 70380193,
           "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_windows_arm64.exe.zip",
-          "downloadCount": 100
+          "downloadCount": 168
         }
       ],
       "status": "ok"
